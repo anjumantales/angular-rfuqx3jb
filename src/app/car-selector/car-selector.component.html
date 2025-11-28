@@ -1,0 +1,21 @@
+<div class="flex gap-4">
+  <!-- Car Type -->
+  <kendo-combobox
+    [data]="carTypes"
+    textField="name"
+    valueField="key"
+    [value]="selectedCarType?.key"
+    (selectionChange)="onCarTypeChange($event)"
+  >
+  </kendo-combobox>
+
+  <!-- Car Model -->
+  <kendo-combobox
+    [data]="carModels"
+    textField="name"
+    valueField="key"
+    [value]="selectedCarModel?.key"
+    (selectionChange)="onCarModelChange($event)"
+  >
+  </kendo-combobox>
+</div>

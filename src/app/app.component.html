@@ -1,0 +1,19 @@
+<div class="p-4 border rounded-lg bg-white shadow">
+  <h2 class="text-xl font-semibold mb-4">Car Selection</h2>
+
+  <form [formGroup]="form" class="space-y-6">
+    <!-- Our reusable Car Type + Car Model selection -->
+    <app-car-selector formControlName="model" [lookupData]="lookupData">
+    </app-car-selector>
+
+    <button
+      type="button"
+      (click)="submit()"
+      class="px-4 py-2 bg-blue-600 text-white rounded"
+    >
+      Submit Form
+    </button>
+
+    <pre class="bg-gray-100 p-3 rounded"> {{ form.value | json }} </pre>
+  </form>
+</div>
